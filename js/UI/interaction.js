@@ -14,6 +14,10 @@ import {
 import { crearJuicioVisual } from "../entities/efectos.js";
 import { tiemposGenerales } from "../data/tiempos.js";
 import { registrarPuntos, VALORES_PUNTAJE } from "../data/puntaje.js";
+import {
+  formatearTiempoTranscurrido,
+  getTiempoTranscurrido,
+} from "../entities/cronometro.js";
 
 function emitGameStart() {
   document.dispatchEvent(new CustomEvent("game:start"));
@@ -99,10 +103,23 @@ canvas.addEventListener("pointerdown", (e) => {
   procesarEntrada(tileIndex);
 });
 
+const listaDeTiempos = {
+  0: [],
+  1: [],
+  2: [],
+  3: [],
+};
 document.addEventListener("keydown", (e) => {
   TILE_KEYS.forEach((tecla, i) => {
     if (e.key === tecla || e.key === tecla.toUpperCase()) {
       procesarEntrada(i);
+      // listaDeTiempos[i].push(
+      //   formatearTiempoTranscurrido(getTiempoTranscurrido()),
+      // );
+    }
+    if (e.key == "e") {
+      console.log(JSON.stringify(listaDeTiempos, null, 2));
+      // console.log(tiemposGenerales);
     }
   });
 });

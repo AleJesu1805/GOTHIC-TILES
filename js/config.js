@@ -304,7 +304,7 @@ export const level = {
   NoOneKnows_QOTSA: {
     tittle: "No One Knows -- Queens Of The Stone Age",
     timeout: 0,
-    dificultad: dificultades[4],
+    dificultad: dificultades[3],
     tiemposUrl: new URL("./tiempos/noOneKnows/tiempos.json", import.meta.url)
       .href,
     cancionUrl: new URL(
@@ -342,6 +342,17 @@ export const level = {
       .href,
     cancionUrl: new URL(
       "../assets/audio/canciones/Gwen Stefani - Luxurius.mp3",
+      import.meta.url,
+    ).href,
+  },
+  Sonwhere: {
+    tittle: "Somewhere I Belong -- Linkin Park",
+    timeout: 0,
+    dificultad: dificultades[3],
+    tiemposUrl: new URL("./tiempos/sonwhere/tiempos.json", import.meta.url)
+      .href,
+    cancionUrl: new URL(
+      "../assets/audio/canciones/Linkin Park - Somewhere I Belong.opus",
       import.meta.url,
     ).href,
   },
