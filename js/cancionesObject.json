@@ -1,0 +1,191 @@
+{
+  "AcidBathFingerPaintingOfTheInsane": {
+    "tittle": "Acid Bath - Finger Painting Of The Insane",
+    "timeout": "0",
+    "dificultad": "2",
+    "tiemposUrl": "js/tempos/FingerPaintingOfTheInsane.json",
+    "cancionUrl": "../assets/audio/canciones/Acid Bath - Finger Painting Of The Insane.mp3"
+  },
+  "aLeeDJMORTALKUMBIA": {
+    "tittle": "aLee DJ - MORTAL KUMBIA",
+    "timeout": "0",
+    "dificultad": "3",
+    "tiemposUrl": "js/tempos/MORTALKUMBIA.json",
+    "cancionUrl": "../assets/audio/canciones/aLee DJ - MORTAL KUMBIA.mp3"
+  },
+  "AnimalAlphaBigSurprise": {
+    "tittle": "Animal Alpha - Big Surprise",
+    "timeout": "0",
+    "dificultad": "1",
+    "tiemposUrl": "js/tempos/BigSurprise.json",
+    "cancionUrl": "../assets/audio/canciones/Animal Alpha - Big Surprise.mp3"
+  },
+  "ArchEnemyHandshakeWithHell": {
+    "tittle": "Arch Enemy - Handshake With Hell",
+    "timeout": "0",
+    "dificultad": "2",
+    "tiemposUrl": "js/tempos/HandshakeWithHell.json",
+    "cancionUrl": "../assets/audio/canciones/Arch Enemy - Handshake With Hell.mp3"
+  },
+  "BlackEyesPeasMyHumps": {
+    "tittle": "Black Eyes Peas - My Humps",
+    "timeout": "0",
+    "dificultad": "4",
+    "tiemposUrl": "js/tempos/MyHumps.json",
+    "cancionUrl": "../assets/audio/canciones/Black Eyes Peas - My Humps.mp3"
+  },
+  "DiableSwingOrchestraZodiacVirtues": {
+    "tittle": "Diable Swing Orchestra - Zodiac Virtues",
+    "timeout": "0",
+    "dificultad": "3",
+    "tiemposUrl": "js/tempos/ZodiacVirtues.json",
+    "cancionUrl": "../assets/audio/canciones/Diable Swing Orchestra - Zodiac Virtues.mp3"
+  },
+  "GeorgeMichaelCarelessWhisper": {
+    "tittle": "George Michael - Careless Whisper",
+    "timeout": "0",
+    "dificultad": "5",
+    "tiemposUrl": "js/tempos/CarelessWhisper.json",
+    "cancionUrl": "../assets/audio/canciones/George Michael - Careless Whisper.mp3"
+  },
+  "GojiraSilvera": {
+    "tittle": "Gojira - Silvera",
+    "timeout": "0",
+    "dificultad": "2",
+    "tiemposUrl": "js/tempos/Silvera.json",
+    "cancionUrl": "../assets/audio/canciones/Gojira - Silvera.mp3"
+  },
+  "GwenStefaniLuxurius": {
+    "tittle": "Gwen Stefani - Luxurius",
+    "timeout": "0",
+    "dificultad": "3",
+    "tiemposUrl": "js/tempos/Luxurius.json",
+    "cancionUrl": "../assets/audio/canciones/Gwen Stefani - Luxurius.mp3"
+  },
+  "KornItsOn": {
+    "tittle": "Korn - Its On",
+    "timeout": "0",
+    "dificultad": "3",
+    "tiemposUrl": "js/tempos/ItsOn.json",
+    "cancionUrl": "../assets/audio/canciones/Korn - Its On.mp3"
+  },
+  "LiimpBizkitBreakStuff": {
+    "tittle": "Liimp Bizkit - Break Stuff",
+    "timeout": "0",
+    "dificultad": "2",
+    "tiemposUrl": "js/tempos/BreakStuff.json",
+    "cancionUrl": "../assets/audio/canciones/Liimp Bizkit - Break Stuff.mp3"
+  },
+  "LinkinParkGivenUp": {
+    "tittle": "Linkin Park - Given Up",
+    "timeout": "0",
+    "dificultad": "5",
+    "tiemposUrl": "js/tempos/GivenUp.json",
+    "cancionUrl": "../assets/audio/canciones/Linkin Park - Given Up.mp3"
+  },
+  "LinkinParkSomewhereIBelong": {
+    "tittle": "Linkin Park - Somewhere I Belong",
+    "timeout": "0",
+    "dificultad": "3",
+    "tiemposUrl": "js/tempos/SomewhereIBelong.json",
+    "cancionUrl": "../assets/audio/canciones/Linkin Park - Somewhere I Belong.opus"
+  },
+  "MarilynMansonSweetDreams": {
+    "tittle": "Marilyn Manson - Sweet Dreams",
+    "timeout": "0",
+    "dificultad": "1",
+    "tiemposUrl": "js/tempos/SweetDreams.json",
+    "cancionUrl": "../assets/audio/canciones/Marilyn Manson - Sweet Dreams.mp3"
+  },
+  "MaximumTheHormoneWhat'sup,people？!": {
+    "tittle": "Maximum The Hormone - What's up, people？!",
+    "timeout": "0",
+    "dificultad": "2",
+    "tiemposUrl": "js/tempos/What'sup,people？!.json",
+    "cancionUrl": "../assets/audio/canciones/Maximum The Hormone - What's up, people？!.mp3"
+  },
+  "MetallicaFrantic": {
+    "tittle": "Metallica - Frantic",
+    "timeout": "0",
+    "dificultad": "3",
+    "tiemposUrl": "js/tempos/Frantic.json",
+    "cancionUrl": "../assets/audio/canciones/Metallica - Frantic.mp3"
+  },
+  "QueensOfTheStoneAgeNoOneKnows": {
+    "tittle": "Queens Of The Stone Age - No One Knows",
+    "timeout": "0",
+    "dificultad": "3",
+    "tiemposUrl": "js/tempos/NoOneKnows.json",
+    "cancionUrl": "../assets/audio/canciones/Queens Of The Stone Age - No One Knows.mp3"
+  },
+  "RoyalBloodOutoftheBlack": {
+    "tittle": "Royal Blood - Out of the Black",
+    "timeout": "0",
+    "dificultad": "4",
+    "tiemposUrl": "js/tempos/OutoftheBlack.json",
+    "cancionUrl": "../assets/audio/canciones/Royal Blood - Out of the Black.m4a"
+  },
+  "ScowlBABABE": {
+    "tittle": "Scowl - B.A.B.E",
+    "timeout": "0",
+    "dificultad": "5",
+    "tiemposUrl": "js/tempos/BABE.json",
+    "cancionUrl": "../assets/audio/canciones/Scowl - B.A.B.E.mp3"
+  },
+  "SilverchairSpawn(Again)": {
+    "tittle": "Silverchair - Spawn (Again)",
+    "timeout": "0",
+    "dificultad": "3",
+    "tiemposUrl": "js/tempos/Spawn(Again).json",
+    "cancionUrl": "../assets/audio/canciones/Silverchair - Spawn (Again).mp3"
+  },
+  "SkindredFiringtheLove": {
+    "tittle": "Skindred - Firing the Love",
+    "timeout": "2000",
+    "dificultad": "3",
+    "tiemposUrl": "js/tempos/FiringtheLove.json",
+    "cancionUrl": "../assets/audio/canciones/Skindred - Firing the Love.mp3"
+  },
+  "SlayerDelusionsofSaviour": {
+    "tittle": "Slayer - Delusions of Saviour",
+    "timeout": "0",
+    "dificultad": "3",
+    "tiemposUrl": "js/tempos/DelusionsofSaviour.json",
+    "cancionUrl": "../assets/audio/canciones/Slayer - Delusions of Saviour.mp3"
+  },
+  "SlayerNoRemorse(IWannaDie)": {
+    "tittle": "Slayer - No Remorse (I Wanna Die)",
+    "timeout": "1000",
+    "dificultad": "3",
+    "tiemposUrl": "js/tempos/NoRemorse(IWannaDie).json",
+    "cancionUrl": "../assets/audio/canciones/Slayer - No Remorse (I Wanna Die).mp3"
+  },
+  "SpineshankDetached": {
+    "tittle": "Spineshank - Detached",
+    "timeout": "0",
+    "dificultad": "5",
+    "tiemposUrl": "js/tempos/Detached.json",
+    "cancionUrl": "../assets/audio/canciones/Spineshank - Detached.mp3"
+  },
+  "StolenBabiesTablescrap": {
+    "tittle": "Stolen Babies - Tablescrap",
+    "timeout": "0",
+    "dificultad": "2",
+    "tiemposUrl": "js/tempos/Tablescrap.json",
+    "cancionUrl": "../assets/audio/canciones/Stolen Babies - Tablescrap.mp3"
+  },
+  "TheBirthdayMassacreRedStars": {
+    "tittle": "The Birthday Massacre - Red Stars",
+    "timeout": "0",
+    "dificultad": "3",
+    "tiemposUrl": "js/tempos/RedStars.json",
+    "cancionUrl": "../assets/audio/canciones/The Birthday Massacre - Red Stars.opus"
+  },
+  "TheDillingerEscapePlanOneofUsistheKiller": {
+    "tittle": "The Dillinger Escape Plan - One of Us is the Killer",
+    "timeout": "0",
+    "dificultad": "2",
+    "tiemposUrl": "js/tempos/OneofUsistheKiller.json",
+    "cancionUrl": "../assets/audio/canciones/The Dillinger Escape Plan - One of Us is the Killer.mp3"
+  }
+}

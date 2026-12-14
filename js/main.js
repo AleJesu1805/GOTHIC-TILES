@@ -27,7 +27,6 @@ import {
   finalScore,
   finalTime,
   dificultades,
-  difficultyColors,
   level,
   pauseButton,
   pauseScreen,
@@ -85,10 +84,10 @@ let nivelActual = level.Prueba;
 
 const levelList = document.querySelector(".level-list");
 const difficultyStyle = document.createElement("style");
-difficultyStyle.textContent = difficultyColors
+difficultyStyle.textContent = Object.entries(dificultades)
   .map(
-    (color, index) =>
-      `.level-option__difficulty--${index}, .level-option__title--${index} { color: ${color}; }`,
+    ([index, dificultad]) =>
+      `.level-option__difficulty--${index}, .level-option__title--${index} { color: ${dificultad.color}; }`,
   )
   .join("\n");
 document.head.append(difficultyStyle);
@@ -106,7 +105,9 @@ for (const [levelId, levelData] of Object.entries(level)) {
   const details = document.createElement("span");
   details.className = "level-option__details";
 
-  const difficultyClass = dificultades.indexOf(levelData.dificultad);
+  const difficultyClass = Object.values(dificultades).findIndex(
+    ({ nombre }) => nombre === levelData.dificultad,
+  );
   const title = document.createElement("span");
   title.className = `level-option__title level-option__title--${difficultyClass}`;
   title.textContent = levelData.tittle;
