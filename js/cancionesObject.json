@@ -163,7 +163,7 @@
   "SpineshankDetached": {
     "tittle": "Spineshank - Detached",
     "timeout": "0",
-    "dificultad": "5",
+    "dificultad": "2",
     "tiemposUrl": "js/tempos/Detached.json",
     "cancionUrl": "../assets/audio/canciones/Spineshank - Detached.mp3"
   },
